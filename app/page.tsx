@@ -463,7 +463,7 @@ export default function PaymentGatewayLanding() {
         <Container className="pb-20 pt-10 md:pb-28">
           <div className="text-center gap-8 rounded-3xl border border-gray-200 bg-white p-8 shadow-sm ">
             <div>
-              <h3 className="text-2xl font-semibold tracking-tight text-gray-900">Ready to level‑up your checkout?</h3>
+              <h3 className="text-2xl font-semibold tracking-tight text-gray-900">Ready to level-up your checkout?</h3>
               <p className="mt-2 text-sm text-gray-600">Create an account in minutes. No credit card required.</p>
               <div className="flex gap-6 text-center justify-center mt-8">
                 <Link
